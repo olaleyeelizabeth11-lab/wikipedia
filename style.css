@@ -1,0 +1,116 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+img {
+    width: 350px;
+    position: relative;
+    top:10px;
+    left:550px ;
+}
+.wiki {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 50px;
+}
+.wiki h1 {
+    font-size: 40px;
+}
+.wiki p {
+    font-size: 15px;
+    font-weight: bold;
+}
+.absolute {
+    width:100px ;
+    position: absolute;
+    padding: 10px 0px;
+    text-align: center;
+}
+
+.absolute:hover {
+    background-color: rgb(227, 230, 247);
+}
+a { 
+    text-decoration: none;
+    color: blue;
+    font-weight: bold; 
+}
+a:hover {
+    background-color: rgb(227, 230, 247);
+    padding: 10px;
+    text-decoration: underline;
+}
+span {
+    font-size: 12px;
+}
+#absolute1 {
+    top: 130px;
+    left: 480px;
+}
+#absolute2 {
+    /* background-color:blue; */
+    top: 230px;
+    left: 420px;
+}
+#absolute3 {
+    /* background-color: rebeccapurple; */
+    top: 330px;
+    left: 400px;
+}
+#absolute4 {
+    top: 430px;
+    left: 450px;
+}
+#absolute5 {
+    top: 500px;
+    left: 530px;
+}
+#absolute6 {
+    top: 130px;
+    right: 380px;
+}
+#absolute7 {
+    /* background-color:blue; */
+    top: 230px;
+    right: 340px;
+}
+#absolute8 {
+    /* background-color: rebeccapurple; */
+    top: 330px;
+    right: 330px;
+}
+#absolute9 {
+    top: 430px;
+    right: 370px;
+}
+#absolute10 {
+    top: 500px;
+    right: 450px;
+}
+input{
+    position: absolute;
+    width: 350px;
+    height: 39px;
+}
+select {
+    width:30px ;
+    position: absolute;
+    padding: 10px 0px;
+    text-align: center;
+    margin:100px 500px;
+    text-align: end;
+    text-decoration: solid;
+    top:499px ;
+    left:330px ;
+}
+.search-bar {
+    display: flex;
+    padding: 10px;
+    margin:100px 500px ;
+}
+button {
+    display: flex;
+    padding: 10px;
+    margin:1px 350px ;
+}
